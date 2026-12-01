@@ -1,33 +1,52 @@
-# medical-clinic-website
+# my-project
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+`medical-clinic-website` is a web application by Shashank Gupta. This README describes what is actually in the repository — see the file list below.
 
-## Built with v0
+## What it does
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+This repository contains the source code for my-project. The details below are taken from the files in this repo.
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_OgnbXb06pkYRsxYwADh63XSAsUDG)
+## Features
 
-## Getting Started
+- App-router routes and layouts live in `app/`
+- Reusable UI components live in `components/`
+- Static assets live in `public/`
 
-First, run the development server:
+## Tech stack
+
+- @base-ui/react
+- @vercel/analytics
+- class-variance-authority
+- clsx
+- lucide-react
+- Next.js
+- React
+- shadcn
+- tailwind-merge
+- tw-animate-css
+
+## How to run
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Project structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `.gitignore`
+- `README.md`
+- `app/`
+- `components.json`
+- `components/`
+- `lib/`
+- `next.config.mjs`
+- `package.json`
+- `pnpm-lock.yaml`
+- `postcss.config.mjs`
+- `public/`
+- `tsconfig.json`
 
-## Learn More
+## Author
 
-To learn more, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+Shashank Gupta — GitHub: https://github.com/ApnaShashank · Portfolio: https://shashankqoder.vercel.app
